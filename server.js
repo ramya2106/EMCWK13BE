@@ -22,7 +22,7 @@ app.post("/sendmail", async(req,res)=>{
 
         await sgMail.sendMultiple({
             to: emaildata,
-            from: SENDER_EMAIL,
+            from: process.env.SENDER_EMAIL,
             subject,
             html: `
             <h3>Hello</h3>
